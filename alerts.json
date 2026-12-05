@@ -1,0 +1,7 @@
+{
+ "checked": "2026-12-05T11:42:21+00:00",
+ "ok": false,
+ "source": "",
+ "error": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_goa.xml: mismatched tag: line 10, column 2 | https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml: mismatched tag: line 10, column 2",
+ "alerts": []
+}
